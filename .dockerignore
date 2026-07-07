@@ -1,0 +1,7 @@
+**/node_modules
+**/dist
+**/.git
+*.tar.gz
+db/*.sql
+db/*.cjs
+db/*.mjs

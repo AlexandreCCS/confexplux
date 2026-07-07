@@ -1,0 +1,8 @@
+# [26/06/2026 - Alexandre Carvalho] ConferenciaEXP - Lux. Porta host 3073 (loopback); Caddy faz o proxy.
+services:
+  conferenciaexp:
+    build: .
+    container_name: conferenciaexp
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:3073:5191"
